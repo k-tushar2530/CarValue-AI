@@ -1,0 +1,46 @@
+{
+    "Registry_Version": "1.0",
+    "Experiment": "E08-B",
+    "Training_Completed": true,
+    "Primary_Model_ID": "Ridge_GB_GBRawF2_CBNative_Equal",
+    "Training_Records": 5540,
+    "Training_Source_SHA256": "65b260ff672c50a11d74c77656320c75f65c06d0eeb406332ef9586699c51a4f",
+    "Selection_Manifest_SHA256": "81bf59606ad56530232f0119e251617a2667b711e079a0ca4f7069ae642673b0",
+    "Final_Base_Model_Fits": 4,
+    "Primary_Components": [
+        "Ridge",
+        "GB",
+        "GBRawF2",
+        "CBNative"
+    ],
+    "Primary_Weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+    ],
+    "Prediction_Currency": "INR",
+    "Software_Versions": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scipy": "1.18.1",
+        "scikit-learn": "1.10.0",
+        "joblib": "1.6.0",
+        "catboost": "1.2.10"
+    },
+    "Runtime_Source_Fingerprints": {
+        "final_prediction_pipeline.py": "4918cb12512d4a800237f47b0fb91666cb06fc21d07a76d08e2f582261b3433c",
+        "preprocessing_pipeline.py": "7fdd8736ba7fa9d86b62ff6c3cb6376fd71594aff76158f9348762c90f86d4db",
+        "catboost_native_training.py": "199cfc48e32550954cfad6deabca8165f8ebd3b1bee093d7fe7413f6fe8829a2"
+    },
+    "Training_Script_SHA256": "ec4dfa939322629d108242094b382a4db219a07d12514d757b5a75584c622db9",
+    "Artifact_Fingerprints": {
+        "Ridge.joblib": "f7eb47f64f2510b5023aa6331e013a8cd0f8510e7975de15f83a8afaa42af55d",
+        "GB.joblib": "fba7fc7b6049323519ddd8630fc70797c3a5841973a4f2f2722ba107927e186d",
+        "GBRawF2.joblib": "c82da1efd5a9cfc5ade241735ade9808acdd6c3e2cfb55f9902d803c15fdb1e1",
+        "CBNative_preprocessor.joblib": "93afa06b13b07d9421763040622679923a3267025826b5d873738bfc7f47ce10",
+        "CBNative.cbm": "a95fa8f44f9de215b9d0c86a7906a53d30a1204d8267418559a9a97832ab469a"
+    },
+    "Hyperparameter_Search_Performed": false,
+    "Reserved_Test_Dataset_Accessed": false
+}

@@ -1,0 +1,1179 @@
+{
+    "Policy_Version": "1.0",
+    "Experiment": "E10-B",
+    "Primary_Model_ID": "Ridge_GB_GBRawF2_CBNative_Equal",
+    "Selection_Manifest_SHA256": "81bf59606ad56530232f0119e251617a2667b711e079a0ca4f7069ae642673b0",
+    "Training_Source_SHA256": "65b260ff672c50a11d74c77656320c75f65c06d0eeb406332ef9586699c51a4f",
+    "Calibration_Source_Fingerprints": {
+        "data\\processed\\train_physics_validated_features.csv": "65b260ff672c50a11d74c77656320c75f65c06d0eeb406332ef9586699c51a4f",
+        "reports\\ensemble_research\\weighted_optimization\\weighted_oof_predictions.csv": "d4ed84b3d2d091c913c9fdef92b37b6cab943cdf3bc4b3381dee49d6ab0b3dec",
+        "reports\\ensemble_research\\grouped_robustness\\grouped_oof_predictions.csv": "0b46dafebc6d6e96a42683d0382a8f28484152ef17c3c5c5eda369d89565f0b1",
+        "models\\final_ensemble\\final_model_manifest.json": "81bf59606ad56530232f0119e251617a2667b711e079a0ca4f7069ae642673b0"
+    },
+    "Method": "Historical_OOF_Log_Error_Calibration",
+    "Coverage_Levels": [
+        80,
+        90,
+        95
+    ],
+    "Default_Coverage": 90,
+    "Price_Boundaries_INR": [
+        200000,
+        500000,
+        1000000,
+        2000000
+    ],
+    "Price_Segments": [
+        "Below_2_Lakh",
+        "2_to_5_Lakh",
+        "5_to_10_Lakh",
+        "10_to_20_Lakh",
+        "20_Lakh_And_Above"
+    ],
+    "Minimum_Segment_Records": 100,
+    "Known_Brand_Model_Pairs": [
+        [
+            "Ambassador",
+            "Ambassador CLASSIC"
+        ],
+        [
+            "Ambassador",
+            "Ambassador Classic"
+        ],
+        [
+            "Ambassador",
+            "Ambassador Grand"
+        ],
+        [
+            "Audi",
+            "Audi A3"
+        ],
+        [
+            "Audi",
+            "Audi A4"
+        ],
+        [
+            "Audi",
+            "Audi A6"
+        ],
+        [
+            "Audi",
+            "Audi Q3"
+        ],
+        [
+            "Audi",
+            "Audi Q5"
+        ],
+        [
+            "Audi",
+            "Audi Q7"
+        ],
+        [
+            "BMW",
+            "BMW 3 Series"
+        ],
+        [
+            "BMW",
+            "BMW 5 Series"
+        ],
+        [
+            "BMW",
+            "BMW 6 Series"
+        ],
+        [
+            "BMW",
+            "BMW 7 Series"
+        ],
+        [
+            "BMW",
+            "BMW X1"
+        ],
+        [
+            "BMW",
+            "BMW X3"
+        ],
+        [
+            "BMW",
+            "BMW X4"
+        ],
+        [
+            "BMW",
+            "BMW X5"
+        ],
+        [
+            "BMW",
+            "BMW X6"
+        ],
+        [
+            "Chevrolet",
+            "Chevrolet Aveo"
+        ],
+        [
+            "Chevrolet",
+            "Chevrolet Beat"
+        ],
+        [
+            "Chevrolet",
+            "Chevrolet Captiva"
+        ],
+        [
+            "Chevrolet",
+            "Chevrolet Cruze"
+        ],
+        [
+            "Chevrolet",
+            "Chevrolet Enjoy"
+        ],
+        [
+            "Chevrolet",
+            "Chevrolet Optra"
+        ],
+        [
+            "Chevrolet",
+            "Chevrolet Sail"
+        ],
+        [
+            "Chevrolet",
+            "Chevrolet Sail Hatchback"
+        ],
+        [
+            "Chevrolet",
+            "Chevrolet Spark"
+        ],
+        [
+            "Chevrolet",
+            "Chevrolet Tavera"
+        ],
+        [
+            "Chevrolet",
+            "Chevrolet Trailblazer"
+        ],
+        [
+            "Daewoo",
+            "Daewoo Matiz"
+        ],
+        [
+            "Datsun",
+            "Datsun GO"
+        ],
+        [
+            "Datsun",
+            "Datsun GO Plus"
+        ],
+        [
+            "Datsun",
+            "Datsun RediGO"
+        ],
+        [
+            "Fiat",
+            "Fiat Avventura"
+        ],
+        [
+            "Fiat",
+            "Fiat Grande Punto"
+        ],
+        [
+            "Fiat",
+            "Fiat Linea"
+        ],
+        [
+            "Fiat",
+            "Fiat Punto"
+        ],
+        [
+            "Force",
+            "Force Gurkha"
+        ],
+        [
+            "Force",
+            "Force One"
+        ],
+        [
+            "Ford",
+            "Ford Aspire"
+        ],
+        [
+            "Ford",
+            "Ford Classic"
+        ],
+        [
+            "Ford",
+            "Ford EcoSport"
+        ],
+        [
+            "Ford",
+            "Ford Ecosport"
+        ],
+        [
+            "Ford",
+            "Ford Endeavour"
+        ],
+        [
+            "Ford",
+            "Ford Fiesta"
+        ],
+        [
+            "Ford",
+            "Ford Figo"
+        ],
+        [
+            "Ford",
+            "Ford Figo Aspire"
+        ],
+        [
+            "Ford",
+            "Ford Freestyle"
+        ],
+        [
+            "Ford",
+            "Ford Fusion"
+        ],
+        [
+            "Ford",
+            "Ford Ikon"
+        ],
+        [
+            "Honda",
+            "Honda Accord"
+        ],
+        [
+            "Honda",
+            "Honda Amaze"
+        ],
+        [
+            "Honda",
+            "Honda BR-V"
+        ],
+        [
+            "Honda",
+            "Honda BRV"
+        ],
+        [
+            "Honda",
+            "Honda Brio"
+        ],
+        [
+            "Honda",
+            "Honda CR-V"
+        ],
+        [
+            "Honda",
+            "Honda City"
+        ],
+        [
+            "Honda",
+            "Honda Civic"
+        ],
+        [
+            "Honda",
+            "Honda Jazz"
+        ],
+        [
+            "Honda",
+            "Honda Mobilio"
+        ],
+        [
+            "Honda",
+            "Honda WR-V"
+        ],
+        [
+            "Hyundai",
+            "Hyundai Accent"
+        ],
+        [
+            "Hyundai",
+            "Hyundai Creta"
+        ],
+        [
+            "Hyundai",
+            "Hyundai EON"
+        ],
+        [
+            "Hyundai",
+            "Hyundai Elantra"
+        ],
+        [
+            "Hyundai",
+            "Hyundai Elite i20"
+        ],
+        [
+            "Hyundai",
+            "Hyundai Getz"
+        ],
+        [
+            "Hyundai",
+            "Hyundai Grand i10"
+        ],
+        [
+            "Hyundai",
+            "Hyundai Grand i10 Nios"
+        ],
+        [
+            "Hyundai",
+            "Hyundai Santa Fe"
+        ],
+        [
+            "Hyundai",
+            "Hyundai Santro"
+        ],
+        [
+            "Hyundai",
+            "Hyundai Santro Xing"
+        ],
+        [
+            "Hyundai",
+            "Hyundai Sonata"
+        ],
+        [
+            "Hyundai",
+            "Hyundai Tucson"
+        ],
+        [
+            "Hyundai",
+            "Hyundai Venue"
+        ],
+        [
+            "Hyundai",
+            "Hyundai Verna"
+        ],
+        [
+            "Hyundai",
+            "Hyundai Xcent"
+        ],
+        [
+            "Hyundai",
+            "Hyundai i10"
+        ],
+        [
+            "Hyundai",
+            "Hyundai i20"
+        ],
+        [
+            "Hyundai",
+            "Hyundai i20 Active"
+        ],
+        [
+            "Isuzu",
+            "Isuzu D-Max"
+        ],
+        [
+            "Isuzu",
+            "Isuzu MU"
+        ],
+        [
+            "Isuzu",
+            "Isuzu MUX"
+        ],
+        [
+            "Jaguar",
+            "Jaguar XE"
+        ],
+        [
+            "Jaguar",
+            "Jaguar XF"
+        ],
+        [
+            "Jeep",
+            "Jeep Compass"
+        ],
+        [
+            "Jeep",
+            "Jeep Wrangler"
+        ],
+        [
+            "Kia",
+            "Kia Seltos"
+        ],
+        [
+            "Land Rover",
+            "Land Rover Discovery Sport"
+        ],
+        [
+            "Land Rover",
+            "Land Rover Range Rover Evoque"
+        ],
+        [
+            "MG",
+            "MG Hector"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Bolero"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Bolero Power Plus"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Ingenio"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Jeep"
+        ],
+        [
+            "Mahindra",
+            "Mahindra KUV 100"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Logan"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Marazzo"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Marshal"
+        ],
+        [
+            "Mahindra",
+            "Mahindra NuvoSport"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Quanto"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Renault"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Scorpio"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Scorpio Getaway"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Ssangyong"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Supro"
+        ],
+        [
+            "Mahindra",
+            "Mahindra TUV 300"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Thar"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Verito"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Willys"
+        ],
+        [
+            "Mahindra",
+            "Mahindra XUV300"
+        ],
+        [
+            "Mahindra",
+            "Mahindra XUV500"
+        ],
+        [
+            "Mahindra",
+            "Mahindra Xylo"
+        ],
+        [
+            "Maruti",
+            "Maruti 800"
+        ],
+        [
+            "Maruti",
+            "Maruti A-Star"
+        ],
+        [
+            "Maruti",
+            "Maruti Alto"
+        ],
+        [
+            "Maruti",
+            "Maruti Alto K10"
+        ],
+        [
+            "Maruti",
+            "Maruti Baleno"
+        ],
+        [
+            "Maruti",
+            "Maruti Celerio"
+        ],
+        [
+            "Maruti",
+            "Maruti Ciaz"
+        ],
+        [
+            "Maruti",
+            "Maruti Dzire"
+        ],
+        [
+            "Maruti",
+            "Maruti Eeco"
+        ],
+        [
+            "Maruti",
+            "Maruti Ertiga"
+        ],
+        [
+            "Maruti",
+            "Maruti Esteem"
+        ],
+        [
+            "Maruti",
+            "Maruti Estilo"
+        ],
+        [
+            "Maruti",
+            "Maruti Gypsy"
+        ],
+        [
+            "Maruti",
+            "Maruti Ignis"
+        ],
+        [
+            "Maruti",
+            "Maruti Omni"
+        ],
+        [
+            "Maruti",
+            "Maruti Ritz"
+        ],
+        [
+            "Maruti",
+            "Maruti S-Cross"
+        ],
+        [
+            "Maruti",
+            "Maruti S-Presso"
+        ],
+        [
+            "Maruti",
+            "Maruti SX4"
+        ],
+        [
+            "Maruti",
+            "Maruti Swift"
+        ],
+        [
+            "Maruti",
+            "Maruti Swift Dzire"
+        ],
+        [
+            "Maruti",
+            "Maruti Vitara Brezza"
+        ],
+        [
+            "Maruti",
+            "Maruti Wagon R"
+        ],
+        [
+            "Maruti",
+            "Maruti XL6"
+        ],
+        [
+            "Maruti",
+            "Maruti Zen"
+        ],
+        [
+            "Maruti",
+            "Maruti Zen Estilo"
+        ],
+        [
+            "Mercedes-Benz",
+            "Mercedes-Benz B"
+        ],
+        [
+            "Mercedes-Benz",
+            "Mercedes-Benz E-Class"
+        ],
+        [
+            "Mercedes-Benz",
+            "Mercedes-Benz GL-Class"
+        ],
+        [
+            "Mercedes-Benz",
+            "Mercedes-Benz GLA Class"
+        ],
+        [
+            "Mercedes-Benz",
+            "Mercedes-Benz GLC"
+        ],
+        [
+            "Mercedes-Benz",
+            "Mercedes-Benz M-Class"
+        ],
+        [
+            "Mercedes-Benz",
+            "Mercedes-Benz New"
+        ],
+        [
+            "Mercedes-Benz",
+            "Mercedes-Benz S-Class"
+        ],
+        [
+            "Mitsubishi",
+            "Mitsubishi Lancer"
+        ],
+        [
+            "Mitsubishi",
+            "Mitsubishi Pajero"
+        ],
+        [
+            "Mitsubishi",
+            "Mitsubishi Pajero Sport"
+        ],
+        [
+            "Nissan",
+            "Nissan Kicks"
+        ],
+        [
+            "Nissan",
+            "Nissan Micra"
+        ],
+        [
+            "Nissan",
+            "Nissan Micra Active"
+        ],
+        [
+            "Nissan",
+            "Nissan Sunny"
+        ],
+        [
+            "Nissan",
+            "Nissan Teana"
+        ],
+        [
+            "Nissan",
+            "Nissan Terrano"
+        ],
+        [
+            "Opel",
+            "Opel Astra"
+        ],
+        [
+            "Peugeot",
+            "Peugeot 309"
+        ],
+        [
+            "Renault",
+            "Renault Captur"
+        ],
+        [
+            "Renault",
+            "Renault Duster"
+        ],
+        [
+            "Renault",
+            "Renault Fluence"
+        ],
+        [
+            "Renault",
+            "Renault KWID"
+        ],
+        [
+            "Renault",
+            "Renault Koleos"
+        ],
+        [
+            "Renault",
+            "Renault Lodgy"
+        ],
+        [
+            "Renault",
+            "Renault Lodgy Stepway"
+        ],
+        [
+            "Renault",
+            "Renault Pulse"
+        ],
+        [
+            "Renault",
+            "Renault Scala"
+        ],
+        [
+            "Renault",
+            "Renault Triber"
+        ],
+        [
+            "Skoda",
+            "Skoda Fabia"
+        ],
+        [
+            "Skoda",
+            "Skoda Kodiaq"
+        ],
+        [
+            "Skoda",
+            "Skoda Laura"
+        ],
+        [
+            "Skoda",
+            "Skoda Octavia"
+        ],
+        [
+            "Skoda",
+            "Skoda Rapid"
+        ],
+        [
+            "Skoda",
+            "Skoda Superb"
+        ],
+        [
+            "Skoda",
+            "Skoda Yeti"
+        ],
+        [
+            "Tata",
+            "Tata Aria"
+        ],
+        [
+            "Tata",
+            "Tata Bolt"
+        ],
+        [
+            "Tata",
+            "Tata Estate"
+        ],
+        [
+            "Tata",
+            "Tata Harrier"
+        ],
+        [
+            "Tata",
+            "Tata Hexa"
+        ],
+        [
+            "Tata",
+            "Tata Indica"
+        ],
+        [
+            "Tata",
+            "Tata Indica V2"
+        ],
+        [
+            "Tata",
+            "Tata Indica Vista"
+        ],
+        [
+            "Tata",
+            "Tata Indigo"
+        ],
+        [
+            "Tata",
+            "Tata Indigo CS"
+        ],
+        [
+            "Tata",
+            "Tata Indigo eCS"
+        ],
+        [
+            "Tata",
+            "Tata Manza"
+        ],
+        [
+            "Tata",
+            "Tata Nano"
+        ],
+        [
+            "Tata",
+            "Tata New Safari"
+        ],
+        [
+            "Tata",
+            "Tata Nexon"
+        ],
+        [
+            "Tata",
+            "Tata Safari"
+        ],
+        [
+            "Tata",
+            "Tata Safari Storme"
+        ],
+        [
+            "Tata",
+            "Tata Sumo"
+        ],
+        [
+            "Tata",
+            "Tata Sumo Gold"
+        ],
+        [
+            "Tata",
+            "Tata Tiago"
+        ],
+        [
+            "Tata",
+            "Tata Tiago NRG"
+        ],
+        [
+            "Tata",
+            "Tata Tigor"
+        ],
+        [
+            "Tata",
+            "Tata Venture"
+        ],
+        [
+            "Tata",
+            "Tata Winger"
+        ],
+        [
+            "Tata",
+            "Tata Xenon"
+        ],
+        [
+            "Tata",
+            "Tata Zest"
+        ],
+        [
+            "Toyota",
+            "Toyota Camry"
+        ],
+        [
+            "Toyota",
+            "Toyota Corolla"
+        ],
+        [
+            "Toyota",
+            "Toyota Etios"
+        ],
+        [
+            "Toyota",
+            "Toyota Etios Cross"
+        ],
+        [
+            "Toyota",
+            "Toyota Etios Liva"
+        ],
+        [
+            "Toyota",
+            "Toyota Fortuner"
+        ],
+        [
+            "Toyota",
+            "Toyota Glanza"
+        ],
+        [
+            "Toyota",
+            "Toyota Innova"
+        ],
+        [
+            "Toyota",
+            "Toyota Innova Crysta"
+        ],
+        [
+            "Toyota",
+            "Toyota Land Cruiser Prado"
+        ],
+        [
+            "Toyota",
+            "Toyota Platinum"
+        ],
+        [
+            "Toyota",
+            "Toyota Premio"
+        ],
+        [
+            "Toyota",
+            "Toyota Qualis"
+        ],
+        [
+            "Toyota",
+            "Toyota Yaris"
+        ],
+        [
+            "Volkswagen",
+            "Volkswagen Ameo"
+        ],
+        [
+            "Volkswagen",
+            "Volkswagen CrossPolo"
+        ],
+        [
+            "Volkswagen",
+            "Volkswagen GTI"
+        ],
+        [
+            "Volkswagen",
+            "Volkswagen Jetta"
+        ],
+        [
+            "Volkswagen",
+            "Volkswagen Multivan"
+        ],
+        [
+            "Volkswagen",
+            "Volkswagen Passat"
+        ],
+        [
+            "Volkswagen",
+            "Volkswagen Polo"
+        ],
+        [
+            "Volkswagen",
+            "Volkswagen Polo GT"
+        ],
+        [
+            "Volkswagen",
+            "Volkswagen Vento"
+        ],
+        [
+            "Volvo",
+            "Volvo S60"
+        ],
+        [
+            "Volvo",
+            "Volvo V40"
+        ],
+        [
+            "Volvo",
+            "Volvo XC40"
+        ],
+        [
+            "Volvo",
+            "Volvo XC60"
+        ],
+        [
+            "Volvo",
+            "Volvo XC90"
+        ]
+    ],
+    "Known_Family_Profile": "Random_CV",
+    "Unknown_Family_Profile": "Grouped_CV",
+    "Profiles": {
+        "Random_CV": {
+            "80": {
+                "Global_Quantile": 0.22880190451862248,
+                "Global_Records": 5540,
+                "Segments": {
+                    "Below_2_Lakh": {
+                        "Quantile": 0.3548705270742758,
+                        "Segment_Records": 945,
+                        "Effective_Calibration_Records": 945,
+                        "Calibration_Source": "Segment"
+                    },
+                    "2_to_5_Lakh": {
+                        "Quantile": 0.2223428693947085,
+                        "Segment_Records": 2427,
+                        "Effective_Calibration_Records": 2427,
+                        "Calibration_Source": "Segment"
+                    },
+                    "5_to_10_Lakh": {
+                        "Quantile": 0.17263379808553125,
+                        "Segment_Records": 1777,
+                        "Effective_Calibration_Records": 1777,
+                        "Calibration_Source": "Segment"
+                    },
+                    "10_to_20_Lakh": {
+                        "Quantile": 0.23567756308290555,
+                        "Segment_Records": 295,
+                        "Effective_Calibration_Records": 295,
+                        "Calibration_Source": "Segment"
+                    },
+                    "20_Lakh_And_Above": {
+                        "Quantile": 0.22880190451862248,
+                        "Segment_Records": 96,
+                        "Effective_Calibration_Records": 5540,
+                        "Calibration_Source": "Global_Fallback"
+                    }
+                }
+            },
+            "90": {
+                "Global_Quantile": 0.312811660684007,
+                "Global_Records": 5540,
+                "Segments": {
+                    "Below_2_Lakh": {
+                        "Quantile": 0.49944438818104686,
+                        "Segment_Records": 945,
+                        "Effective_Calibration_Records": 945,
+                        "Calibration_Source": "Segment"
+                    },
+                    "2_to_5_Lakh": {
+                        "Quantile": 0.30185295357956043,
+                        "Segment_Records": 2427,
+                        "Effective_Calibration_Records": 2427,
+                        "Calibration_Source": "Segment"
+                    },
+                    "5_to_10_Lakh": {
+                        "Quantile": 0.227539321589596,
+                        "Segment_Records": 1777,
+                        "Effective_Calibration_Records": 1777,
+                        "Calibration_Source": "Segment"
+                    },
+                    "10_to_20_Lakh": {
+                        "Quantile": 0.33219127303068596,
+                        "Segment_Records": 295,
+                        "Effective_Calibration_Records": 295,
+                        "Calibration_Source": "Segment"
+                    },
+                    "20_Lakh_And_Above": {
+                        "Quantile": 0.312811660684007,
+                        "Segment_Records": 96,
+                        "Effective_Calibration_Records": 5540,
+                        "Calibration_Source": "Global_Fallback"
+                    }
+                }
+            },
+            "95": {
+                "Global_Quantile": 0.42662173167121686,
+                "Global_Records": 5540,
+                "Segments": {
+                    "Below_2_Lakh": {
+                        "Quantile": 0.6181688172072857,
+                        "Segment_Records": 945,
+                        "Effective_Calibration_Records": 945,
+                        "Calibration_Source": "Segment"
+                    },
+                    "2_to_5_Lakh": {
+                        "Quantile": 0.39972089160787405,
+                        "Segment_Records": 2427,
+                        "Effective_Calibration_Records": 2427,
+                        "Calibration_Source": "Segment"
+                    },
+                    "5_to_10_Lakh": {
+                        "Quantile": 0.2867701539209513,
+                        "Segment_Records": 1777,
+                        "Effective_Calibration_Records": 1777,
+                        "Calibration_Source": "Segment"
+                    },
+                    "10_to_20_Lakh": {
+                        "Quantile": 0.4358920099172501,
+                        "Segment_Records": 295,
+                        "Effective_Calibration_Records": 295,
+                        "Calibration_Source": "Segment"
+                    },
+                    "20_Lakh_And_Above": {
+                        "Quantile": 0.42662173167121686,
+                        "Segment_Records": 96,
+                        "Effective_Calibration_Records": 5540,
+                        "Calibration_Source": "Global_Fallback"
+                    }
+                }
+            }
+        },
+        "Grouped_CV": {
+            "80": {
+                "Global_Quantile": 0.3314212268344594,
+                "Global_Records": 5540,
+                "Segments": {
+                    "Below_2_Lakh": {
+                        "Quantile": 0.47847902406363474,
+                        "Segment_Records": 762,
+                        "Effective_Calibration_Records": 762,
+                        "Calibration_Source": "Segment"
+                    },
+                    "2_to_5_Lakh": {
+                        "Quantile": 0.34383070673041694,
+                        "Segment_Records": 2565,
+                        "Effective_Calibration_Records": 2565,
+                        "Calibration_Source": "Segment"
+                    },
+                    "5_to_10_Lakh": {
+                        "Quantile": 0.26587929534793275,
+                        "Segment_Records": 1832,
+                        "Effective_Calibration_Records": 1832,
+                        "Calibration_Source": "Segment"
+                    },
+                    "10_to_20_Lakh": {
+                        "Quantile": 0.31902227329804944,
+                        "Segment_Records": 260,
+                        "Effective_Calibration_Records": 260,
+                        "Calibration_Source": "Segment"
+                    },
+                    "20_Lakh_And_Above": {
+                        "Quantile": 0.4181983834983587,
+                        "Segment_Records": 121,
+                        "Effective_Calibration_Records": 121,
+                        "Calibration_Source": "Segment"
+                    }
+                }
+            },
+            "90": {
+                "Global_Quantile": 0.4554171496745578,
+                "Global_Records": 5540,
+                "Segments": {
+                    "Below_2_Lakh": {
+                        "Quantile": 0.6374547887313184,
+                        "Segment_Records": 762,
+                        "Effective_Calibration_Records": 762,
+                        "Calibration_Source": "Segment"
+                    },
+                    "2_to_5_Lakh": {
+                        "Quantile": 0.4578731485157643,
+                        "Segment_Records": 2565,
+                        "Effective_Calibration_Records": 2565,
+                        "Calibration_Source": "Segment"
+                    },
+                    "5_to_10_Lakh": {
+                        "Quantile": 0.3467664410255029,
+                        "Segment_Records": 1832,
+                        "Effective_Calibration_Records": 1832,
+                        "Calibration_Source": "Segment"
+                    },
+                    "10_to_20_Lakh": {
+                        "Quantile": 0.41818150257103603,
+                        "Segment_Records": 260,
+                        "Effective_Calibration_Records": 260,
+                        "Calibration_Source": "Segment"
+                    },
+                    "20_Lakh_And_Above": {
+                        "Quantile": 0.5028782914677787,
+                        "Segment_Records": 121,
+                        "Effective_Calibration_Records": 121,
+                        "Calibration_Source": "Segment"
+                    }
+                }
+            },
+            "95": {
+                "Global_Quantile": 0.5673374501592505,
+                "Global_Records": 5540,
+                "Segments": {
+                    "Below_2_Lakh": {
+                        "Quantile": 0.7996497265674272,
+                        "Segment_Records": 762,
+                        "Effective_Calibration_Records": 762,
+                        "Calibration_Source": "Segment"
+                    },
+                    "2_to_5_Lakh": {
+                        "Quantile": 0.5689509408840774,
+                        "Segment_Records": 2565,
+                        "Effective_Calibration_Records": 2565,
+                        "Calibration_Source": "Segment"
+                    },
+                    "5_to_10_Lakh": {
+                        "Quantile": 0.4517809276893381,
+                        "Segment_Records": 1832,
+                        "Effective_Calibration_Records": 1832,
+                        "Calibration_Source": "Segment"
+                    },
+                    "10_to_20_Lakh": {
+                        "Quantile": 0.5367739478358491,
+                        "Segment_Records": 260,
+                        "Effective_Calibration_Records": 260,
+                        "Calibration_Source": "Segment"
+                    },
+                    "20_Lakh_And_Above": {
+                        "Quantile": 0.5931470330813013,
+                        "Segment_Records": 121,
+                        "Effective_Calibration_Records": 121,
+                        "Calibration_Source": "Segment"
+                    }
+                }
+            }
+        }
+    },
+    "Formal_Coverage_Guarantee": false,
+    "Final_Model_Changed": false,
+    "Reserved_Test_Dataset_Accessed": false
+}

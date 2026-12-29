@@ -1,0 +1,39 @@
+Metric,Value
+Experiment,E09
+Final Selected Model,Ridge_GB_GBRawF2_CBNative_Equal
+Training Records,5540
+Reserved Test Records,1386
+Evaluated Candidates,8
+Total Test Predictions,11088
+Final Test MAE INR,63854.01697337707
+Final Test RMSE INR,112766.79844319692
+Final Test R2,0.9420196222890136
+Final Test MAPE Percentage,15.233561593156733
+Final Test Premium MAE INR,467390.07100471214
+Final Test Mean Error INR,-5223.160839183649
+Final Test Within 20 Percent,74.17027417027417
+Final Test Severe Error Percentage,2.7417027417027415
+Final Test Negative Predictions,0
+Final Test MAE CI95 Lower INR,55743.49970722455
+Final Test MAE CI95 Upper INR,73629.52262173612
+MAE Reduction vs Dummy Percentage,75.39787269355077
+Primary Model Test MAE Rank,1
+Best Observed Test MAE Candidate,Ridge_GB_GBRawF2_CBNative_Equal
+Previously Unseen Family Records,10
+Previously Unseen Brand Records,2
+Identical Processed Row Overlaps,0
+Macro Family MAE INR,99947.19706852257
+Non-Positive Component Corrections,0
+Bootstrap Repetitions,2000
+Validation Tests Passed,59
+Historical Sources Verified,180
+Research Figures Generated,5
+Additional Model Fits,0
+Hyperparameter Search Performed,False
+Final Model Changed,False
+Model Artifacts Modified,False
+Dataset Modified,False
+Previous Reports Modified,False
+Reserved Test Dataset Accessed,True
+Independent Evaluation Completed,True
+Total Runtime Seconds,5.889546600000358
